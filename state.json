@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "updated": "2026-12-05T09:11:05Z",
+  "sources": {
+    "claude-code-changelog": {
+      "latest": "2.1.337"
+    },
+    "claude-code-security-advisories": {
+      "ids": [
+        "GHSA-2jjv-qf24-vfm4",
+        "GHSA-4fgq-fpq9-mr3g",
+        "GHSA-4q92-rfm6-2cqx",
+        "GHSA-4vp2-6q8c-pvq2",
+        "GHSA-5cwg-9f6j-9jvx",
+        "GHSA-5hhx-v7f6-x7gv",
+        "GHSA-5xjx-9qx6-jcrv",
+        "GHSA-66m2-gx93-v996",
+        "GHSA-66q4-vfjg-2qhh",
+        "GHSA-7835-87q9-rgvv",
+        "GHSA-7mv8-j34q-vp7q",
+        "GHSA-9f65-56v6-gxw7",
+        "GHSA-ff64-7w26-62rf",
+        "GHSA-fg94-h982-f3mm",
+        "GHSA-j4h9-wv2m-wrf7",
+        "GHSA-jh7p-qr78-84p7",
+        "GHSA-mhg7-666j-cqg4",
+        "GHSA-mmgp-wc2j-qcv7",
+        "GHSA-ph6w-f82w-28w6",
+        "GHSA-pmw4-pwvc-3hx2",
+        "GHSA-pq7j-f95f-qfcv",
+        "GHSA-q5hj-mxqh-vv77",
+        "GHSA-q728-gf8j-w49r",
+        "GHSA-qgqw-h4xq-7w8w",
+        "GHSA-qxfv-fcpc-w36x",
+        "GHSA-vhw5-3g5m-8ggf",
+        "GHSA-vp62-r36r-9xqp",
+        "GHSA-x56v-x2h6-7j34",
+        "GHSA-x5gv-jw7f-j6xj",
+        "GHSA-xq4m-mc3c-vvg3"
+      ],
+      "initialised": true
+    },
+    "claude-code-action-release": {
+      "tag": "v1"
+    },
+    "docs-subagents": {
+      "sha256": "fcc73aff2cf3cdca6d68d66f4cb8eea330675bb6267979b5fc93a7a8e0fef4e3"
+    },
+    "docs-hooks": {
+      "sha256": "490d1377b6770b76a94c002ecfd1f0774f071cb6eedb400899198310596813f2"
+    },
+    "docs-settings": {
+      "sha256": "6bb1b74c27e9b70c19e1155376c3ca51ab1402f60cd75386815792d328be1382"
+    },
+    "docs-slash-commands": {
+      "sha256": "14cfcab41be0e361237e7470e75facff363df5a5086c7b159549bea73151ab2e"
+    },
+    "docs-skills": {
+      "sha256": "14cfcab41be0e361237e7470e75facff363df5a5086c7b159549bea73151ab2e"
+    },
+    "docs-memory": {
+      "sha256": "49b1eaaf2ac714a9ebe027e0912cd9ec64f1efb5f42fde519a61004813d27962"
+    },
+    "docs-security": {
+      "sha256": "95c7d47321bceb1e8e3a1c19648c9f7d60b388dddc74585cd26294950cd3a7da"
+    },
+    "docs-iam-permissions": {
+      "sha256": "3d494d9c75795856ac085ea2d4986e651e90523d69218d14083c52482d0e79e5"
+    },
+    "owasp-llm-top10": {
+      "sha256": "2d20cdda1c42fdad5f7a4757ea4141f29d573e2e875e978d966eef8c59da7c0c"
+    },
+    "owasp-agentic-top10": {
+      "sha256": "d0f277d4a0afb882ef063510ad4cd7019f85507be948996f9d3ab1b4cf14675a"
+    },
+    "mitre-atlas-data": {
+      "tag": "v2026.11"
+    },
+    "nist-ai-rmf": {
+      "sha256": "f56591246e8c3ccf5f64dd2959aa843be85380d859d3570fa147e9531cc51e54"
+    }
+  },
+  "failures": {},
+  "last_claude_run": 1796461865.939515
+}
